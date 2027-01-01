@@ -7,7 +7,6 @@
 </svelte:head>
 
 <h1>Hello, world</h1>
-{#if}
 
 <p>
   A SvelteKit site, prerendered, and deployed to Thanks, Computer by a push to
