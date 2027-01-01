@@ -8,8 +8,10 @@ on every push to `main`, with no secret in this repository.
 | `svelte.config.js` | The adapter: `@txco/svelte-adapter-thankscomputer` writes the build to `txco-web/` |
 | `src/routes/+layout.js` | `prerender = true`: every page is built ahead of time |
 | `.github/workflows/txco-deploy.yml` | Calls the deploy workflow of `LoremLabs/txco-deploy` |
+| `OPS/web/` | The site's own operations: `GET /api/hello?name=…`, answered by a nano-op, and a redirect from `/old-about` |
+| `txco.yaml` | For your machine: `txco dev` serves the build with the operations. The deploy does not read it |
 
-There is no `txco.yaml` and no deploy key. The workflow asks GitHub for a
+There is no deploy key. The workflow asks GitHub for a
 token that says which repository, branch and workflow it is, and the console
 at `console.thanks.computer` checks it and lets the job deploy to this
 project's own tenant.
