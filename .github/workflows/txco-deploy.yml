@@ -1,0 +1,11 @@
+name: Deploy to Thanks, Computer
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  deploy:
+    uses: LoremLabs/txco-deploy/.github/workflows/deploy.yml@v1

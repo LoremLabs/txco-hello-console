@@ -1,0 +1,5 @@
+node_modules
+.svelte-kit
+txco-web
+.txco
+.DS_Store
