@@ -8,4 +8,4 @@ permissions:
   id-token: write
 jobs:
   deploy:
-    uses: LoremLabs/txco-deploy/.github/workflows/deploy.yml@unreleased
+    uses: LoremLabs/txco-deploy/.github/workflows/deploy.yml@v1
