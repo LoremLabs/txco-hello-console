@@ -3,3 +3,4 @@ node_modules
 txco-web
 .txco
 .DS_Store
+*.wasm

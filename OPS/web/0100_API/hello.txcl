@@ -1,0 +1,4 @@
+# GET /api/hello?name=… The answer is made by the nano-op beside this file,
+# hello.js, and sent by ../0110_API_OUT/hello.txcl.
+WHEN @src == "http" && @web.req.method == "GET" && @web.req.url.path == "/api/hello"
+  EXEC "op://hello"

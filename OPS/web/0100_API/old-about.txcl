@@ -1,0 +1,7 @@
+# A redirect. It works because no page is a file at /old-about: a file is
+# answered before any operation runs.
+WHEN @src == "http" && @web.req.url.path == "/old-about"
+  EMIT @web.res.status = 308,
+       @web.res.headers.location.0 = "/about",
+       @web.res.body = b64"",
+       @halt = true

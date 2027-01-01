@@ -1,0 +1,5 @@
+# For your own machine: `txco dev` serves the build with the operations in
+# OPS/web. The deploy does not read this file.
+stacks:
+  web:
+    abi: txco-web
