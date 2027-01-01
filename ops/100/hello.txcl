@@ -1,2 +1,0 @@
-WHEN @src == "http" && @web.req.method == "GET" && @web.req.url.path == "/api/hello"
-  EXEC "op://hello"
