@@ -1,0 +1,6 @@
+# A second stack, to see the deploy carry more than one.
+WHEN @src == "http"
+  EMIT @web.res.status = 200,
+       @web.res.headers.content-type.0 = "text/plain",
+       @web.res.body = &b64encode("notes\n"),
+       @halt = true
