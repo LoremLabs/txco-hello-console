@@ -1,0 +1,5 @@
+WHEN @src == "http" && ._hello.body =~ /./
+  EMIT @web.res.status = 200,
+       @web.res.headers.content-type.0 = "application/json",
+       @web.res.body = &b64encode(._hello.body),
+       @halt = true
