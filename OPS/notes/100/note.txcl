@@ -1,7 +1,0 @@
-# This stack was a test and is retired. txco has no stack delete, so its one
-# operation answers that it is gone.
-WHEN @src == "http"
-  EMIT @web.res.status = 410,
-       @web.res.headers.content-type.0 = "text/plain",
-       @web.res.body = &b64encode("gone\n"),
-       @halt = true
