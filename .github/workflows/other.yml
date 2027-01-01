@@ -1,0 +1,12 @@
+# A test of the console, not a way to deploy. It calls the same deploy
+# workflow from a second file. The project is tied to txco-deploy.yml, so the
+# console refuses this one (wrong_file). Run by hand.
+name: "Test: a second workflow file"
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  deploy:
+    uses: LoremLabs/txco-deploy/.github/workflows/deploy.yml@v1
